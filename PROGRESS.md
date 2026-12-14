@@ -49,7 +49,7 @@ Branch: `react-migration`
   - [x] `/women/minimal.html` (`women/minimal.html`) — verified at 320, 768, 1024, 1440px
   - [x] `/women/y2k.html` (`women/y2k.html`) — verified at 320, 768, 1024, 1440px
 - [x] `MenHubPage` (`men/men.html` → `/men/men.html`) — verified against legacy at 320, 768, 1024, 1440px
-- [ ] `WomenHubPage` (`women/index.html` → `/women/index.html`)
+- [x] `WomenHubPage` (`women/index.html` → `/women/index.html`) — verified against legacy at 320, 768, 1024, 1440px
 - [ ] `WomenShowcasePage` (`women.html` → `/women.html`)
 - [ ] `MenShowcasePage` (`men.html` → `/men.html`)
 - [ ] `NotFoundPage` (`*`)
