@@ -55,9 +55,9 @@ Branch: `react-migration`
 - [x] `NotFoundPage` (`*`) — verified at 320, 768, 1024, 1440px
 
 ## Step 5: Final Deliverables & Verification
-- [ ] `README.md`
-- [ ] `PARITY_REPORT.md`
-- [ ] Visual & text comparison against `/legacy` at 320, 768, 1024, 1440px
-- [ ] CSS isolation acceptance test (navigating without reload)
-- [ ] Full interactive flows verification (dev + `vite preview` + refresh/deep links)
-- [ ] Zero console errors/warnings, `npm run build` & ESLint zero errors
+- [x] `README.md`
+- [x] `PARITY_REPORT.md`
+- [x] Visual & text comparison against `/legacy` at 320, 768, 1024, 1440px
+- [x] CSS isolation acceptance test (navigating without reload)
+- [x] Full interactive flows verification (dev + `vite preview` + refresh/deep links)
+- [x] Zero console errors/warnings, `npm run build` & ESLint zero errors
