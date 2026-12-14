@@ -26,7 +26,7 @@ Branch: `react-migration`
 - [x] `HomePage` (`index.html` → `/`, `/index.html`) — verified against legacy at 320, 768, 1024, 1440px
 - [x] `AboutPage` (`about.html` → `/about.html`) — verified against legacy at 320, 768, 1024, 1440px
 - [x] `ContactPage` (`contact.html` → `/contact.html`) — verified against legacy at 320, 768, 1024, 1440px
-- [ ] `ThankYouPage` (`thankyou.html` → `/thankyou.html`)
+- [x] `ThankYouPage` (`thankyou.html` → `/thankyou.html`) — verified against legacy at 320, 768, 1024, 1440px
 - [ ] `LoginPage` (`login.html` → `/login.html`)
 - [ ] `SignupPage` (`signup.html` → `/signup.html`)
 - [ ] `WishlistPage` (`wishlist.html` → `/wishlist.html`)
