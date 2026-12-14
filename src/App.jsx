@@ -12,6 +12,7 @@ import MenHubPage from './pages/MenHubPage';
 import WomenHubPage from './pages/WomenHubPage';
 import WomenShowcasePage from './pages/WomenShowcasePage';
 import MenShowcasePage from './pages/MenShowcasePage';
+import NotFoundPage from './pages/NotFoundPage';
 
 const MEN_STYLES = [
   'casual',
@@ -87,6 +88,7 @@ export default function App() {
             element={<Navigate to={`/women/${slug}.html`} replace />}
           />
         ))}
+        <Route path="*" element={<NotFoundPage />} />
       </Route>
     </Routes>
   );
