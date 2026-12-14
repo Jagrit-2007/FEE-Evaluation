@@ -24,7 +24,7 @@ Branch: `react-migration`
 
 ## Step 4: Page-by-Page Conversion & Parity Check (27 Pages + 404)
 - [x] `HomePage` (`index.html` → `/`, `/index.html`) — verified against legacy at 320, 768, 1024, 1440px
-- [ ] `AboutPage` (`about.html` → `/about.html`)
+- [x] `AboutPage` (`about.html` → `/about.html`) — verified against legacy at 320, 768, 1024, 1440px
 - [ ] `ContactPage` (`contact.html` → `/contact.html`)
 - [ ] `ThankYouPage` (`thankyou.html` → `/thankyou.html`)
 - [ ] `LoginPage` (`login.html` → `/login.html`)

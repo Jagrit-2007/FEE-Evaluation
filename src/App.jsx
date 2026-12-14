@@ -1,6 +1,7 @@
 import { Routes, Route, Navigate } from 'react-router-dom';
 import Layout from './components/Layout';
 import HomePage from './pages/HomePage';
+import AboutPage from './pages/AboutPage';
 
 export default function App() {
   return (
@@ -8,6 +9,8 @@ export default function App() {
       <Route element={<Layout />}>
         <Route path="/" element={<HomePage />} />
         <Route path="/index.html" element={<Navigate to="/" replace />} />
+        <Route path="/about.html" element={<AboutPage />} />
+        <Route path="/about" element={<Navigate to="/about.html" replace />} />
       </Route>
     </Routes>
   );
