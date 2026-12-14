@@ -5,6 +5,7 @@ import AboutPage from './pages/AboutPage';
 import ContactPage from './pages/ContactPage';
 import ThankYouPage from './pages/ThankYouPage';
 import LoginPage from './pages/LoginPage';
+import SignupPage from './pages/SignupPage';
 
 export default function App() {
   return (
@@ -20,6 +21,8 @@ export default function App() {
         <Route path="/thankyou" element={<Navigate to="/thankyou.html" replace />} />
         <Route path="/login.html" element={<LoginPage />} />
         <Route path="/login" element={<Navigate to="/login.html" replace />} />
+        <Route path="/signup.html" element={<SignupPage />} />
+        <Route path="/signup" element={<Navigate to="/signup.html" replace />} />
       </Route>
     </Routes>
   );

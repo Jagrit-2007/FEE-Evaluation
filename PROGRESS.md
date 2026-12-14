@@ -28,7 +28,7 @@ Branch: `react-migration`
 - [x] `ContactPage` (`contact.html` → `/contact.html`) — verified against legacy at 320, 768, 1024, 1440px
 - [x] `ThankYouPage` (`thankyou.html` → `/thankyou.html`) — verified against legacy at 320, 768, 1024, 1440px
 - [x] `LoginPage` (`login.html` → `/login.html`) — verified against legacy at 320, 768, 1024, 1440px
-- [ ] `SignupPage` (`signup.html` → `/signup.html`)
+- [x] `SignupPage` (`signup.html` → `/signup.html`) — verified against legacy at 320, 768, 1024, 1440px
 - [ ] `WishlistPage` (`wishlist.html` → `/wishlist.html`)
 - [ ] `OutfitDetailPage` — 8 Men detail pages:
   - [ ] `/men/casual.html` (`men/casual.html`)

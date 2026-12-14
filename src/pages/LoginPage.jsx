@@ -2,6 +2,7 @@ import { useState, useRef, useEffect } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { getUsers, isValidEmail } from '../utils/auth';
 import { useAuth } from '../hooks/useAuth';
+import AuthSignedInView from '../components/AuthSignedInView';
 
 export default function LoginPage() {
   const [email, setEmail] = useState('');
@@ -105,48 +106,10 @@ export default function LoginPage() {
       ></div>
 
       {currentUser && !isRedirecting ? (
-        <div className="auth-form-container">
-          <h2 className="serif">Already Signed In</h2>
-          <p style={{ marginBottom: '1.5rem' }}>
-            You are currently signed in as{' '}
-            <strong style={{ color: 'var(--plum)' }}>
-              {currentUser.name}
-            </strong>{' '}
-            ({currentUser.email}).
-          </p>
-          <div style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap' }}>
-            <Link
-              to="/"
-              style={{
-                padding: '0.9rem 1.8rem',
-                background: 'var(--plum)',
-                color: 'var(--ivory)',
-                textTransform: 'uppercase',
-                fontSize: '12px',
-                letterSpacing: '0.1em',
-                display: 'inline-block',
-              }}
-            >
-              Go to Home
-            </Link>
-            <button
-              id="authLogoutBtn"
-              onClick={logoutSession}
-              style={{
-                padding: '0.9rem 1.8rem',
-                background: 'transparent',
-                border: '1px solid var(--plum)',
-                color: 'var(--plum)',
-                textTransform: 'uppercase',
-                fontSize: '12px',
-                letterSpacing: '0.1em',
-                cursor: 'pointer',
-              }}
-            >
-              Sign Out
-            </button>
-          </div>
-        </div>
+        <AuthSignedInView
+          currentUser={currentUser}
+          onSignOut={logoutSession}
+        />
       ) : (
         <div className="auth-form-container">
           <h2 className="serif">Welcome Back</h2>
