@@ -11,6 +11,7 @@ import OutfitDetailPage from './pages/OutfitDetailPage';
 import MenHubPage from './pages/MenHubPage';
 import WomenHubPage from './pages/WomenHubPage';
 import WomenShowcasePage from './pages/WomenShowcasePage';
+import MenShowcasePage from './pages/MenShowcasePage';
 
 const MEN_STYLES = [
   'casual',
@@ -71,6 +72,7 @@ export default function App() {
         <Route path="/women/index.html" element={<WomenHubPage />} />
         <Route path="/women" element={<Navigate to="/women/index.html" replace />} />
         <Route path="/women.html" element={<WomenShowcasePage />} />
+        <Route path="/men.html" element={<MenShowcasePage />} />
         {WOMEN_STYLES.map((slug) => (
           <Route
             key={`women-${slug}`}

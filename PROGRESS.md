@@ -51,7 +51,7 @@ Branch: `react-migration`
 - [x] `MenHubPage` (`men/men.html` → `/men/men.html`) — verified against legacy at 320, 768, 1024, 1440px
 - [x] `WomenHubPage` (`women/index.html` → `/women/index.html`) — verified against legacy at 320, 768, 1024, 1440px
 - [x] `WomenShowcasePage` (`women.html` → `/women.html`) — verified against legacy at 320, 768, 1024, 1440px (preserved missing images & no-op lookbook)
-- [ ] `MenShowcasePage` (`men.html` → `/men.html`)
+- [x] `MenShowcasePage` (`men.html` → `/men.html`) — verified against legacy at 320, 768, 1024, 1440px (preserved double-toggle hamburger & catalog modal)
 - [ ] `NotFoundPage` (`*`)
 
 ## Step 5: Final Deliverables & Verification
