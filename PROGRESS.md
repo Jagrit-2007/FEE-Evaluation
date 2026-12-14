@@ -29,7 +29,7 @@ Branch: `react-migration`
 - [x] `ThankYouPage` (`thankyou.html` → `/thankyou.html`) — verified against legacy at 320, 768, 1024, 1440px
 - [x] `LoginPage` (`login.html` → `/login.html`) — verified against legacy at 320, 768, 1024, 1440px
 - [x] `SignupPage` (`signup.html` → `/signup.html`) — verified against legacy at 320, 768, 1024, 1440px
-- [ ] `WishlistPage` (`wishlist.html` → `/wishlist.html`)
+- [x] `WishlistPage` (`wishlist.html` → `/wishlist.html`) — verified against legacy at 320, 768, 1024, 1440px
 - [ ] `OutfitDetailPage` — 8 Men detail pages:
   - [ ] `/men/casual.html` (`men/casual.html`)
   - [ ] `/men/formal.html` (`men/formal.html`)

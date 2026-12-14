@@ -6,6 +6,7 @@ import ContactPage from './pages/ContactPage';
 import ThankYouPage from './pages/ThankYouPage';
 import LoginPage from './pages/LoginPage';
 import SignupPage from './pages/SignupPage';
+import WishlistPage from './pages/WishlistPage';
 
 export default function App() {
   return (
@@ -23,6 +24,8 @@ export default function App() {
         <Route path="/login" element={<Navigate to="/login.html" replace />} />
         <Route path="/signup.html" element={<SignupPage />} />
         <Route path="/signup" element={<Navigate to="/signup.html" replace />} />
+        <Route path="/wishlist.html" element={<WishlistPage />} />
+        <Route path="/wishlist" element={<Navigate to="/wishlist.html" replace />} />
       </Route>
     </Routes>
   );
