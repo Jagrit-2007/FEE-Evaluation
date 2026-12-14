@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Elossence</title>
+    <script>
+      (function () {
+        var base = '__VITE_BASE__';
+        if (base.indexOf('__') === 0) {
+          base = '/';
+        }
+        var l = window.location;
+        var path = l.pathname;
+        var rel = path.indexOf(base) === 0 ? path.slice(base.length) : path.replace(/^\//, '');
+        var target =
+          l.protocol +
+          '//' +
+          l.hostname +
+          (l.port ? ':' + l.port : '') +
+          base +
+          '?p=' +
+          encodeURIComponent('/' + rel) +
+          (l.search ? '&q=' + encodeURIComponent(l.search.slice(1)) : '') +
+          l.hash;
+        l.replace(target);
+      })();
+    </script>
+  </head>
+  <body></body>
+</html>

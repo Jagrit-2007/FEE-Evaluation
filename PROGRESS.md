@@ -1,0 +1,63 @@
+# React Migration Progress Checklist
+
+Branch: `react-migration`
+
+## Step 1 & 2: Setup & Infrastructure
+- [x] Create branch `react-migration` and `PROGRESS.md`
+- [x] Move all original files into `/legacy` preserving relative structure
+- [x] Copy all 133 local images into `public/` preserving folder structure and exact filenames
+- [x] Scaffold Vite + React + React Router project (`package.json`, `vite.config.js`, `eslint.config.js`, `index.html`, `public/404.html`)
+- [x] Port original CSS files to `src/styles/` (frozen, verbatim) + per-page inline `<style>` sheets
+- [x] Implement `src/utils/` (`auth.js`, `wishlist.js`, `recentlyViewed.js`, `assets.js`, `paths.js`)
+- [x] Implement `src/context/` (`ToastContext.jsx`, `AuthContext.jsx`, `WishlistContext.jsx`, `RecentlyViewedContext.jsx`)
+- [x] Implement `RouteStyles.jsx` and `Layout.jsx` (per-route `<title>`, CSS isolation, scroll/hash reset, transient state reset)
+- [x] Set up React Router with progressively registered page routes
+
+## Step 3: Shared Components
+- [x] `Toast.jsx`
+- [x] `Header.jsx`
+- [x] `Footer.jsx`
+- [x] `IntroOverlay.jsx`
+- [x] `WishlistButton.jsx`
+- [x] `RecentlyViewedSection.jsx`
+- [x] `NewsletterSection.jsx`
+
+## Step 4: Page-by-Page Conversion & Parity Check (27 Pages + 404)
+- [x] `HomePage` (`index.html` → `/`, `/index.html`) — verified against legacy at 320, 768, 1024, 1440px
+- [ ] `AboutPage` (`about.html` → `/about.html`)
+- [ ] `ContactPage` (`contact.html` → `/contact.html`)
+- [ ] `ThankYouPage` (`thankyou.html` → `/thankyou.html`)
+- [ ] `LoginPage` (`login.html` → `/login.html`)
+- [ ] `SignupPage` (`signup.html` → `/signup.html`)
+- [ ] `WishlistPage` (`wishlist.html` → `/wishlist.html`)
+- [ ] `OutfitDetailPage` — 8 Men detail pages:
+  - [ ] `/men/casual.html` (`men/casual.html`)
+  - [ ] `/men/formal.html` (`men/formal.html`)
+  - [ ] `/men/college.html` (`men/college.html`)
+  - [ ] `/men/party.html` (`men/party.html`)
+  - [ ] `/men/streetwear.html` (`men/streetwear.html`)
+  - [ ] `/men/traditional.html` (`men/traditional.html`)
+  - [ ] `/men/minimal.html` (`men/minimal.html`)
+  - [ ] `/men/y2k.html` (`men/y2k.html`)
+- [ ] `OutfitDetailPage` — 8 Women detail pages:
+  - [ ] `/women/casual.html` (`women/casual.html`)
+  - [ ] `/women/streetwear.html` (`women/streetwear.html`)
+  - [ ] `/women/formal.html` (`women/formal.html`)
+  - [ ] `/women/college.html` (`women/college.html`)
+  - [ ] `/women/party.html` (`women/party.html`)
+  - [ ] `/women/traditional.html` (`women/traditional.html`)
+  - [ ] `/women/minimal.html` (`women/minimal.html`)
+  - [ ] `/women/y2k.html` (`women/y2k.html`)
+- [ ] `MenHubPage` (`men/men.html` → `/men/men.html`)
+- [ ] `WomenHubPage` (`women/index.html` → `/women/index.html`)
+- [ ] `WomenShowcasePage` (`women.html` → `/women.html`)
+- [ ] `MenShowcasePage` (`men.html` → `/men.html`)
+- [ ] `NotFoundPage` (`*`)
+
+## Step 5: Final Deliverables & Verification
+- [ ] `README.md`
+- [ ] `PARITY_REPORT.md`
+- [ ] Visual & text comparison against `/legacy` at 320, 768, 1024, 1440px
+- [ ] CSS isolation acceptance test (navigating without reload)
+- [ ] Full interactive flows verification (dev + `vite preview` + refresh/deep links)
+- [ ] Zero console errors/warnings, `npm run build` & ESLint zero errors

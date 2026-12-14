@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Elossence | Premium Fashion Showcase</title>
+<!-- Linked Stylesheet -->
+<link rel="stylesheet" href="style.css">
+<!-- Prevent replaying intro animation when navigating to Home -->
+<script>
+  if (sessionStorage.getItem('elossence_intro_seen')) {
+    document.write('<style>#ellosence-intro { display: none !important; }</style>');
+  } else {
+    sessionStorage.setItem('elossence_intro_seen', 'true');
+  }
+</script>
+</head>
+<body>
+  
+  <!-- Intro animation : start -->
+  <div id="ellosence-intro">
+    <div class="intro-inner">
+
+      <!-- Infinity symbol -->
+      <div class="infinity-wrap">
+        <div class="logo-mark logo-mark-lg">
+          <span class="loop loop-left"></span>
+          <span class="loop loop-right"></span>
+        </div>
+      </div>
+
+      <!-- Breaking each element (the letter of brand) by span so that we can animate it -->
+      <div class="wordmark">
+        
+        <span>e</span><span>l</span><span>o</span><span>s</span><span>s</span><span>e</span><span>n</span><span>c</span><span>e</span>
+      </div>
+
+      <div>
+        <div class="loader-dots">          
+          <span></span>                    
+          <span></span>                     
+          <span></span>
+        </div>     
+      </div>
+  
+      
+    </div>
+  </div>
+
+
+  <!-- Intro animation : end -->
+
+  <header>
+
+    <!-- space seperate two different classes for this block
+    . container handles the general styles in overall code & .nav-wrapper handles specific code  -->
+    <div class="container nav-wrapper">
+      <div class="logo-area">
+        <div class="logo-mark">
+          <span class="loop loop-left"></span>
+          <span class="loop loop-right"></span>
+        </div>
+        <span class="logo-text">elossence</span>
+      </div>
+      
+      <!-- Navigation bar -->
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="men/men.html">Men</a>
+        <a href="women/index.html">Women</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact Us</a>
+        <a href="#recently-viewed" class="nav-recently">Recently Viewed</a>
+        <a href="wishlist.html" class="wishlist-nav">
+          <span class="nav-heart">♡</span>
+          <span class="wishlist-count">0</span>
+        </a>
+      </nav>
+
+      <!-- Login & sign up -->
+      <div class="nav-actions">
+        <button onclick="window.location.href='login.html'">Login</button>
+        <button class="dark" onclick="window.location.href='signup.html'">Sign Up</button>
+      </div>
+      
+      <!-- Hamburger -->
+      <div class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+
+  </header>
+ 
+  <!-- Cinematic Main Hero -->
+  <section class="hero-full">
+    <div class="cinematic-overlay"></div>
+    <div class="cinematic-content">
+      <h1>Elevate Your Style, <br><i>Express Your You.</i></h1>
+      <p>Discover timeless pieces and modern essentials crafted for every moment of your life.</p>
+      <div class="hero-cta-group">
+        <a href="#trending" class="btn-light">VIEW SHOWCASE</a>
+        <a href="#recently-viewed" class="btn-outline-light">RECENTLY VIEWED</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Spacer 1 -->
+  <section class="editorial-statement">
+    <h2 class="serif">Defining the Modern Epoch</h2>
+    <p>Elossence curates a visual poetry of garments. Every thread weaves a narrative of elegance, designed not just to be worn, but to be experienced. We invite you to explore the intersection of classical tailoring and contemporary silhouette.</p>
+  </section>
+
+  <!-- Grand Heritage Collection -->
+  <section class="heritage-section">
+    <div class="cinematic-overlay"></div> 
+    <div class="cinematic-content">
+      <h2>The Heritage Collection</h2>
+      <p>An opulent celebration of slow fashion, rooted in tradition and tailored for the modern silhouette. Deep hues, rich textures, and timeless craftsmanship.</p>
+      <a href="#" class="btn-light">Discover The Magic</a>
+    </div>
+  </section>
+
+  <!-- Spacer 2 -->
+  <section class="editorial-statement" style="padding-bottom: 4rem;">
+    <h2 class="serif">The Duality of Form</h2>
+    <p>Exploring the delicate balance between structural mastery and fluid grace. Two distinct collections, unified by an uncompromising dedication to the art of dress.</p>
+  </section>
+
+  <!-- Men & women sections -->
+
+  <!-- Men section -->
+  <section class="container collections">
+    <div class="collection-block">
+      <div class="collection-img-wrap">
+        <img src="images/signatureMen.jpeg" alt="The Men's Edit">
+      </div>
+      <h3 class="serif">The Men's Edit</h3>
+      <p>Sharp tailoring and brooding silhouettes for the modern gentleman.</p>
+      <a href="men/men.html" class="link-arrow-dark">Explore Collection</a>
+    </div>
+    
+    <!-- Women section -->
+    <div class="collection-block">
+      <div class="collection-img-wrap">
+        <img src="images/toppick.jpeg" alt="The Women's Edit">
+      </div>
+      <h3 class="serif">The Women's Edit</h3>
+      <p>Delicate fluidity meets architectural structure.</p>
+      <a href="women/index.html" class="link-arrow-dark">Explore Collection</a>
+    </div>
+  </section>
+
+  <!-- Dark Editorial Interlude -->
+  <section class="interlude">
+    <h2 class="serif">"True luxury is not just in what you wear, but in how it makes you feel. A garment should act as a second skin, tailored to the contours of your spirit."</h2>
+    <p>— The Elossence Atelier</p>
+  </section>
+
+  <!-- Trending Now -->
+  <section id="trending" class="trending container">
+    <h2 class="section-title serif">Trending Now</h2>
+    <div class="grid-4">
+      <div class="product-card" onclick="trackTrendingClick('trend-noir', 'Noir Structured Blazer', 'Women · Tailoring', 'images/noirWomen.jpeg', 'women/formal.html')">
+        <div class="trending-img-wrap">
+          <img src="images/noirWomen.jpeg" alt="Noir Structured Blazer">
+          <button class="wishlist-btn" onclick="event.stopPropagation(); toggleWishlist(this, 'trend-noir', 'Noir Structured Blazer', 'images/noirWomen.jpeg', 'Women')" title="Save to Wishlist">♡</button>
+        </div>
+        <div class="product-info">
+          <h4 class="serif">Noir Structured Blazer</h4>
+          <p>Archival Silhouette &middot; <span class="trend-link">Explore &rarr;</span></p>
+        </div>
+      </div>
+
+      <div class="product-card" onclick="trackTrendingClick('trend-organza', 'Organza Silk Wrap', 'Women · Couture', 'images/ivoryWomen.jpeg', 'women/traditional.html')">
+        <div class="trending-img-wrap">
+          <img src="images/ivoryWomen.jpeg" alt="Organza Silk Wrap">
+          <button class="wishlist-btn" onclick="event.stopPropagation(); toggleWishlist(this, 'trend-organza', 'Organza Silk Wrap', 'images/ivoryWomen.jpeg', 'Women')" title="Save to Wishlist">♡</button>
+        </div>
+        <div class="product-info">
+          <h4 class="serif">Organza Silk Wrap</h4>
+          <p>Bespoke Tailoring &middot; <span class="trend-link">Explore &rarr;</span></p>
+        </div>
+      </div>
+
+      <div class="product-card" onclick="trackTrendingClick('trend-overcoat', 'Cashmere Monochrome Overcoat', 'Men · Outerwear', 'images/cash,mereOvercoatMen.jpeg', 'men/formal.html')">
+        <div class="trending-img-wrap">
+          <img src="images/cash,mereOvercoatMen.jpeg" alt="Cashmere Monochrome Overcoat">
+          <button class="wishlist-btn" onclick="event.stopPropagation(); toggleWishlist(this, 'trend-overcoat', 'Cashmere Monochrome Overcoat', 'images/cash,mereOvercoatMen.jpeg', 'Men')" title="Save to Wishlist">♡</button>
+        </div>
+        <div class="product-info">
+          <h4 class="serif">Monochrome Overcoat</h4>
+          <p>Winter '26 Preview &middot; <span class="trend-link">Explore &rarr;</span></p>
+        </div>
+      </div>
+
+      <div class="product-card" onclick="trackTrendingClick('trend-linen', 'Pleated Linen Resort Trousers', 'Men · Mediterranean', 'images/pleatedtrousersMen.jpeg', 'men/casual.html')">
+        <div class="trending-img-wrap">
+          <img src="images/pleatedtrousersMen.jpeg" alt="Pleated Linen Resort Trousers">
+          <button class="wishlist-btn" onclick="event.stopPropagation(); toggleWishlist(this, 'trend-linen', 'Pleated Linen Resort Trousers', 'images/pleatedtrousersMen.jpeg', 'Men')" title="Save to Wishlist">♡</button>
+        </div>
+        <div class="product-info">
+          <h4 class="serif">Linen Resort Suit</h4>
+          <p>Mediterranean Series &middot; <span class="trend-link">Explore &rarr;</span></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Values -->
+  <div style="background: var(--bg-alt);">
+    <section class="container values">
+      <h2 class="section-title serif">The Elossence Ethos</h2>
+      <div class="grid-3">
+        <div class="value-item">
+          <h4 class="serif">Finest Materials</h4>
+          <p>We source only premium, sustainable fabrics that feel as luxurious as they look.</p>
+        </div>
+        <div class="value-item">
+          <h4 class="serif">Timeless Design</h4>
+          <p>Pieces crafted not for a single season, but to remain staples in your wardrobe forever.</p>
+        </div>
+        <div class="value-item">
+          <h4 class="serif">Ethical Craftsmanship</h4>
+          <p>Every garment is produced with care, respecting both the artisans and the environment.</p>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- Recently Viewed Section -->
+  <section id="recently-viewed" class="recently-viewed-section">
+    <div class="container">
+      <div class="recently-viewed-header">
+        <div class="recently-viewed-header-left">
+          <h2 class="serif">Recently Viewed</h2>
+          <p>Curated pieces and silhouettes you've recently explored</p>
+        </div>
+        <button id="btnClearRecent" class="btn-clear-recent" onclick="clearRecentlyViewed()">Clear History</button>
+      </div>
+      <div id="recently-viewed-container"></div>
+    </div>
+  </section>
+
+
+  <!-- Newsletter -->
+  <section class="container newsletter">
+    <h2 class="serif">Join the Inner Circle</h2>
+    <p>Subscribe to receive updates on exclusive runway releases, styling inspirations, and private atelier viewings.</p>
+    <form id="newsletter-form" class="form-group" novalidate>
+      <input type="email" id="newsletter-email" placeholder="Enter your email address" required autocomplete="email">
+      <button type="submit" id="newsletter-btn">Subscribe</button>
+    </form>
+    <div id="newsletter-msg" class="newsletter-feedback"></div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="logo-area" style="margin-bottom: 1rem;">
+            <div class="logo-mark">
+              <span class="loop loop-left"></span>
+              <span class="loop loop-right"></span>
+            </div>
+            <span class="logo-text">elossence</span>
+          </div>
+          <p>Elevating everyday style with delicate, luxurious essentials designed for the modern aesthetic.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Discover</h4>
+          <ul>
+            <li><a href="#">Heritage Collection</a></li>
+            <li><a href="#">Women's Showcase</a></li>
+            <li><a href="#">Men's Showcase</a></li>
+            <li><a href="#">Editorials</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Maison</h4>
+          <ul>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Ateliers</a></li>
+            <li><a href="#">Craftsmanship</a></li>
+            <li><a href="#">Sustainability</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Client Services</h4>
+          <ul>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="contact.html">Bespoke Appointments</a></li>
+            <li><a href="about.html">Garment Care</a></li>
+            <li><a href="contact.html">Private Viewing</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Elossence. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Shared JS Engine -->
+  <script src="users.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

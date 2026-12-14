@@ -1,0 +1,85 @@
+/* =================================
+   LIGHT THEME FOR PAGE + GAPS
+   ================================= */
+
+body {
+    background-color: #f5f1eb;
+}
+
+/* The area between the images */
+.wf-grid {
+    background-color: #f5f1eb;
+    width: 90%;
+    max-width: 1200px;
+    margin: 40px auto;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+
+    /* SPACE BETWEEN IMAGES */
+    gap: 25px;
+}
+
+
+/* =================================
+   IMAGE ALIGNMENT
+   ================================= */
+
+.wf-block {
+    width: 100%;
+    overflow: hidden;
+}
+
+.wf-block-img {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    display: block;
+}
+
+
+/* =================================
+   TOP PICKS
+   ================================= */
+
+.wf-block-wide {
+    grid-column: 1 / 3;
+}
+
+.wf-block-wide .wf-block-img {
+    width: 100%;
+    height: 600px;
+    object-fit: cover;
+}
+
+
+/* =================================
+   HERO BACKGROUND
+   ================================= */
+
+.wf-hero {
+    background-color: #f5f1eb;
+}
+
+
+/* =================================
+   MOBILE
+   ================================= */
+
+@media (max-width: 768px) {
+
+    .wf-grid {
+        grid-template-columns: 1fr;
+        width: 92%;
+        gap: 20px;
+    }
+
+    .wf-block-wide {
+        grid-column: 1;
+    }
+
+    .wf-block-img,
+    .wf-block-wide .wf-block-img {
+        height: 450px;
+    }
+}

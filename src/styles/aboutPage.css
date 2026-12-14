@@ -1,0 +1,47 @@
+.about-page {
+            min-height: calc(100vh - 86px);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 80px 8%;
+            background: #FBF3EF;
+        }
+
+        .about-content {
+            max-width: 850px;
+            text-align: center;
+        }
+
+        .about-content h1 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 4rem;
+            font-weight: 500;
+            color: #4B3230;
+            margin-bottom: 25px;
+        }
+
+        .about-content p {
+            font-family: 'Jost', sans-serif;
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: #7A5450;
+            margin-bottom: 25px;
+        }
+
+        .about-content ul {
+            text-align: left;
+            max-width: 700px;
+            margin: 40px auto 0;
+            padding-left: 25px;
+            color: #7A5450;
+            line-height: 2;
+            font-family: 'Jost', sans-serif;
+        }
+
+        .about-content li {
+            margin-bottom: 10px;
+        }
+
+        .about-content strong {
+            color: #4B3230;
+        }
