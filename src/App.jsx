@@ -2,6 +2,7 @@ import { Routes, Route, Navigate } from 'react-router-dom';
 import Layout from './components/Layout';
 import HomePage from './pages/HomePage';
 import AboutPage from './pages/AboutPage';
+import ContactPage from './pages/ContactPage';
 
 export default function App() {
   return (
@@ -11,6 +12,8 @@ export default function App() {
         <Route path="/index.html" element={<Navigate to="/" replace />} />
         <Route path="/about.html" element={<AboutPage />} />
         <Route path="/about" element={<Navigate to="/about.html" replace />} />
+        <Route path="/contact.html" element={<ContactPage />} />
+        <Route path="/contact" element={<Navigate to="/contact.html" replace />} />
       </Route>
     </Routes>
   );
