@@ -30,24 +30,24 @@ Branch: `react-migration`
 - [x] `LoginPage` (`login.html` → `/login.html`) — verified against legacy at 320, 768, 1024, 1440px
 - [x] `SignupPage` (`signup.html` → `/signup.html`) — verified against legacy at 320, 768, 1024, 1440px
 - [x] `WishlistPage` (`wishlist.html` → `/wishlist.html`) — verified against legacy at 320, 768, 1024, 1440px
-- [ ] `OutfitDetailPage` — 8 Men detail pages:
-  - [ ] `/men/casual.html` (`men/casual.html`)
-  - [ ] `/men/formal.html` (`men/formal.html`)
-  - [ ] `/men/college.html` (`men/college.html`)
-  - [ ] `/men/party.html` (`men/party.html`)
-  - [ ] `/men/streetwear.html` (`men/streetwear.html`)
-  - [ ] `/men/traditional.html` (`men/traditional.html`)
-  - [ ] `/men/minimal.html` (`men/minimal.html`)
-  - [ ] `/men/y2k.html` (`men/y2k.html`)
-- [ ] `OutfitDetailPage` — 8 Women detail pages:
-  - [ ] `/women/casual.html` (`women/casual.html`)
-  - [ ] `/women/streetwear.html` (`women/streetwear.html`)
-  - [ ] `/women/formal.html` (`women/formal.html`)
-  - [ ] `/women/college.html` (`women/college.html`)
-  - [ ] `/women/party.html` (`women/party.html`)
-  - [ ] `/women/traditional.html` (`women/traditional.html`)
-  - [ ] `/women/minimal.html` (`women/minimal.html`)
-  - [ ] `/women/y2k.html` (`women/y2k.html`)
+- [x] `OutfitDetailPage` — 8 Men detail pages:
+  - [x] `/men/casual.html` (`men/casual.html`) — verified at 320, 768, 1024, 1440px
+  - [x] `/men/formal.html` (`men/formal.html`) — verified at 320, 768, 1024, 1440px
+  - [x] `/men/college.html` (`men/college.html`) — verified at 320, 768, 1024, 1440px
+  - [x] `/men/party.html` (`men/party.html`) — verified at 320, 768, 1024, 1440px
+  - [x] `/men/streetwear.html` (`men/streetwear.html`) — verified at 320, 768, 1024, 1440px
+  - [x] `/men/traditional.html` (`men/traditional.html`) — verified at 320, 768, 1024, 1440px
+  - [x] `/men/minimal.html` (`men/minimal.html`) — verified at 320, 768, 1024, 1440px
+  - [x] `/men/y2k.html` (`men/y2k.html`) — verified at 320, 768, 1024, 1440px
+- [x] `OutfitDetailPage` — 8 Women detail pages:
+  - [x] `/women/casual.html` (`women/casual.html`) — verified at 320, 768, 1024, 1440px
+  - [x] `/women/streetwear.html` (`women/streetwear.html`) — verified at 320, 768, 1024, 1440px
+  - [x] `/women/formal.html` (`women/formal.html`) — verified at 320, 768, 1024, 1440px
+  - [x] `/women/college.html` (`women/college.html`) — verified at 320, 768, 1024, 1440px
+  - [x] `/women/party.html` (`women/party.html`) — verified at 320, 768, 1024, 1440px
+  - [x] `/women/traditional.html` (`women/traditional.html`) — verified at 320, 768, 1024, 1440px
+  - [x] `/women/minimal.html` (`women/minimal.html`) — verified at 320, 768, 1024, 1440px
+  - [x] `/women/y2k.html` (`women/y2k.html`) — verified at 320, 768, 1024, 1440px
 - [ ] `MenHubPage` (`men/men.html` → `/men/men.html`)
 - [ ] `WomenHubPage` (`women/index.html` → `/women/index.html`)
 - [ ] `WomenShowcasePage` (`women.html` → `/women.html`)

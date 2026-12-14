@@ -7,6 +7,29 @@ import ThankYouPage from './pages/ThankYouPage';
 import LoginPage from './pages/LoginPage';
 import SignupPage from './pages/SignupPage';
 import WishlistPage from './pages/WishlistPage';
+import OutfitDetailPage from './pages/OutfitDetailPage';
+
+const MEN_STYLES = [
+  'casual',
+  'formal',
+  'college',
+  'party',
+  'streetwear',
+  'traditional',
+  'minimal',
+  'y2k',
+];
+
+const WOMEN_STYLES = [
+  'casual',
+  'streetwear',
+  'formal',
+  'college',
+  'party',
+  'traditional',
+  'minimal',
+  'y2k',
+];
 
 export default function App() {
   return (
@@ -26,6 +49,34 @@ export default function App() {
         <Route path="/signup" element={<Navigate to="/signup.html" replace />} />
         <Route path="/wishlist.html" element={<WishlistPage />} />
         <Route path="/wishlist" element={<Navigate to="/wishlist.html" replace />} />
+        {MEN_STYLES.map((slug) => (
+          <Route
+            key={`men-${slug}`}
+            path={`/men/${slug}.html`}
+            element={<OutfitDetailPage folder="men" slug={slug} />}
+          />
+        ))}
+        {MEN_STYLES.map((slug) => (
+          <Route
+            key={`men-redir-${slug}`}
+            path={`/men/${slug}`}
+            element={<Navigate to={`/men/${slug}.html`} replace />}
+          />
+        ))}
+        {WOMEN_STYLES.map((slug) => (
+          <Route
+            key={`women-${slug}`}
+            path={`/women/${slug}.html`}
+            element={<OutfitDetailPage folder="women" slug={slug} />}
+          />
+        ))}
+        {WOMEN_STYLES.map((slug) => (
+          <Route
+            key={`women-redir-${slug}`}
+            path={`/women/${slug}`}
+            element={<Navigate to={`/women/${slug}.html`} replace />}
+          />
+        ))}
       </Route>
     </Routes>
   );
